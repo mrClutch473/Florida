@@ -1,0 +1,203 @@
+{% load static %}
+
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Tampa</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+		<link rel="stylesheet" href="{% static 'main/css/main.css' %}" />
+		<link rel="stylesheet" href="{% static 'main/css/dop_styles_for_pages.css' %}" />
+		<link rel="icon" href="{% static 'main/images/florida_logo3.png' %}" type="image/png">
+		<noscript><link rel="stylesheet" href="{% static 'main/css/noscript.css' %}" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+				<!-- Note: The "styleN" class below should match that of the banner element. -->
+					<header id="header" class="alt style5">
+						<a href="{% url 'home' %}" class="logo"><strong>Florida</strong> <span>by Clutch</span></a>
+						<nav>
+							<a href="#menu">Меню</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="{% url 'home' %}">Главная</a></li>
+							<li><a href="{% url '404' %}">Новости</a></li>
+							<li><a href="{% url '404' %}">Тренды</a></li>
+							<li><a href="{% url '404' %}">Достопримечательности</a></li>
+						</ul>
+						<ul class="actions stacked">
+							<li><a href="{% url 'home' %}#contact" class="button next scrolly">Оставить заявку</a></li>
+						</ul>
+					</nav>
+
+				<!-- Banner -->
+				<!-- Note: The "styleN" class below should match that of the header element. -->
+					<section id="banner" class="style5">
+						<div class="inner">
+							<span class="image">
+								<img src="{% static 'main/images/tampa/tampa_banner.jpg' %}" alt="" />
+							</span>
+							<header class="major">
+								<h1>Тампа</h1>
+							</header>
+							<div class="content">
+								<p>Здесь на каждом шагу вас ждут удивительные контрасты: аромат свежесваренного кубинского кофе из уютных кафе соседствует с запахом океанского бриза, а отголоски пиратских историй переплетаются с современными культурными тенденциями. Один день в Тампе — это возможность перенестись из бурлящего центра с его неоновыми огнями в мир тихих, живописных набережных, где время течет неспешно, а каждый закат дарит ощущение полного покоя.</p>
+							</div>
+						</div>
+					</section>
+
+				<!-- Main -->
+<div id="main">
+
+						<!-- One -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h2>Краткое описание</h2>
+									</header>
+									<p>Начните свое путешествие с аквариума «Флорида» — одного из крупнейших в США, где вы пройдете через стеклянный тоннель под плавающими акулами, а тропические рыбы будут кружить в считанных сантиметрах от вас.
+
+Продолжите приключение на знаменитой набережной Риверуок — идеальном месте для прогулок с панорамными видами на сверкающий силуэт города, современные скульптуры и уютные парковые зоны у воды.
+
+Искупайтесь в лазурных водах пляжа Клируотер с его белоснежным песком и игривыми дельфинами, а затем посетите уникальный парк Леттэм-парк — настоящий тропический оазис с водными садами, экзотическими птицами и мостами в японском стиле.
+
+Этот тур подарит вам море эмоций — от знакомства с подводным миром до наслаждения современными красотами залива Тампа-Бэй!</p>
+								</div>
+							</section>
+
+						<!-- Two -->
+							<section id="two" class="spotlights">
+								<section >
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/orlando/orlando_disney_4.jpg' %}" alt="" data-position="center center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>Аквариум «Флорида»</h3>
+											</header>
+											<p>Представьте, как стоите под сводом из чистой воды, где над головой плавают огромные черепахи и быстрые акулы. Вокруг — целый подводный город с разноцветными кораллами, где яркие рыбки-клоуны играют в прятки среди водорослей, а осьминоги меняют цвет, словно хамелеоны.
+
+В зоне контакта можно осторожно погладить морских звезд с шершавой кожей и скатов, скользких как шёлк. А на шоу дельфинов вы увидите, как эти умницы прыгают через обручи и играют в мяч со своими тренерами — даже взрослые начнут аплодировать как дети!</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button">Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+								<section >
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/orlando/orlando_animal_3.jpg' %}" alt="" data-position="top center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>Набережная Риверуок</h3>
+											</header>
+											<p>Это место, где город встречается с водой, создавая идеальный маршрут для неспешных прогулок. Представьте: вы идете по широкой дорожке, слева — сверкающие небоскребы, справа — спокойные воды залива Хиллсборо, а над головой — пальмы, склонившие свои кроны к самой воде.
+
+По пути вас ждут уютные площадки для отдыха с современными скамейками, стильные фонари и то и дело встречаются скульптуры и инсталляции под открытым небом. Можно остановиться у фонтана, покормить уток или просто наблюдать, как по заливу скользят белоснежные яхты и водные такси.</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button">Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+
+								<section >
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/orlando/orlando_universal_1.jpg' %}" alt="" data-position="25% 25%" />
+									</a>
+									<div class="content" id="start_anim">
+										<div class="inner">
+											<header class="major">
+												<h3>Пляж Клируотер</h3>
+											</header>
+											<p>Этот пляж — настоящая жемчужина Мексиканского залива с белоснежным песком, который нежно переливается на солнце. Здесь ласковые бирюзовые волны накатывают на берег, приглашая окунуться в чистую теплую воду. На пляже вас ждут удобные шезлонги и зонтики, где можно расслабиться под щебет морских птиц.
+
+Главное волшебство начинается на закате, когда небо окрашивается в огненные краски, а с пирса доносятся веселые мелодии уличных музыкантов. Часто прямо у берега можно увидеть игривых дельфинов, выпрыгивающих из воды — зрелище, от которого захватывает дух!</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button" >Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+							</section>
+</div>
+
+						<!-- Three -->
+							<section id="three">
+								<div class="inner">
+									<header class="major">
+										<h2>Леттэм-парк</h2>
+									</header>
+									<p>Этот парк — настоящий оазис спокойствия и красоты, где сливаются в гармонии природа, искусство и архитектура. Представьте себе тропический рай с вековыми дубами, одетыми в свисающие испанские мхи, где извилистые тропинки ведут через цветущие сады к тихим прудам, украшенным кувшинками и лилиями. Воздух наполнен ароматом магнолий и жасмина, а пение птиц создает естественную симфонию, сопровождающую вашу прогулку.
+<br>
+										<br>
+Главной жемчужиной парка являются его уникальные японские сады с арочными мостиками, каменными фонарями и традиционными пагодами, отражающимися в зеркальной глади прудов. Здесь каждый уголок продуман до мелочей — от каскадных водопадов до уютных беседок, скрытых в тени бамбуковых рощ. Особое очарование этому месту придают ручные белки и яркие попугаи, которые с удовольствием позируют для фотографий.
+<br>
+										<br>
+										Лучше всего посещать парк на закате, когда последние лучи солнца окрашивают сад в золотые тона, а зажигающиеся фонари создают сказочную атмосферу. Именно здесь, в этом умиротворяющем уголке Тампы, вы по-настоящему почувствуете гармонию с природой и сможете подвести итоги своего путешествия.
+<br>
+										<br>
+Парк Леттэм-парк станет той самой точкой в вашем приключении, которая останется в памяти как момент абсолютного спокойствия и воссоединения с природой. Прощаясь с Тамой, вы унесете с собой не только яркие впечатления от ее достопримечательностей, но и частичку этого удивительного места — места, где современный городской ритм уступает место вечной красоте природы.</p>
+								<div id="target_anim">
+								<span class="image main" id="kaseya"><img src="{% static 'main/images/orlando/orlando_aligator_2.jpg' %}" alt="" ></span>
+									<ul class="actions" style="margin-left: 7.7em;gap: 110px;">
+										<li><a href="{% url '404' %}" class="button next">Подробнее</a></li>
+										<li><a href="{% url 'home' %}#contact" class="button next" id="butToAssert" style="transform: scale(1.4);">Перейти к заявке</a></li>
+										<li><a href="{% url 'home' %}" class="button next">На главную</a></li>
+									</ul>
+								</div>
+								</div>
+
+							</section>
+
+
+				<!-- Footer -->
+			<footer id="footer" style="
+    border-top: solid 1px rgba(212, 212, 255, 0.1);
+">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="https://github.com/mrClutch473" class="icon brands alt fa-github"><span class="label">Github</span></a></li>
+								<li><a href="https://kwork.ru/user/mrclutch473" class="icon brands alt fa-bandcamp"><span class="label">Kwork</span></a></li>
+								<li><a href="https://mrclutch473@gmail.com" class="icon brands alt fa-weixin"><span class="label">Gmail</span></a></li>
+								<li><a href="https://t.me/mrClutch473" class="icon brands alt fa-telegram"><span class="label">Telegram</span></a></li>
+								<li><a href="https://vk.com/mrclutch473" class="icon brands alt fa-vk"><span class="label">Vk</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; CLUTCH CORP</li><li>Design by <a href="https://kwork.ru/user/mrclutch473">mrClutch</a></li>
+							</ul>
+						</div>
+					</footer>
+
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="{% static 'main/assets/js/jquery.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrolly.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrollex.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/browser.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/breakpoints.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/util.js' %}"></script>
+			<script src="{% static 'main/assets/js/main.js' %}"></script>
+
+
+	</body>
+</html>

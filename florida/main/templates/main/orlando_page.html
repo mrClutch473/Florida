@@ -1,0 +1,191 @@
+{% load static %}
+
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Orlando</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+		<link rel="stylesheet" href="{% static 'main/css/main.css' %}" />
+		<link rel="stylesheet" href="{% static 'main/css/dop_styles_for_pages.css' %}" />
+		<link rel="stylesheet" href="{% static 'main/css/dop_styles_orlando.css' %}" />
+		<link rel="icon" href="{% static 'main/images/florida_logo3.png' %}" type="image/png">
+		<noscript><link rel="stylesheet" href="{% static 'main/css/noscript.css' %}" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+				<!-- Note: The "styleN" class below should match that of the banner element. -->
+					<header id="header" class="alt style1">
+						<a href="{% url 'home' %}" class="logo"><strong>Florida</strong> <span>by Clutch</span></a>
+						<nav>
+							<a href="#menu">Меню</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="{% url 'home' %}">Главная</a></li>
+							<li><a href="{% url '404' %}">Новости</a></li>
+							<li><a href="{% url '404' %}">Тренды</a></li>
+							<li><a href="{% url '404' %}">Достопримечательности</a></li>
+						</ul>
+						<ul class="actions stacked">
+							<li><a href="{% url 'home' %}#contact" class="button next scrolly">Оставить заявку</a></li>
+						</ul>
+					</nav>
+
+				<!-- Banner -->
+				<!-- Note: The "styleN" class below should match that of the header element. -->
+					<section id="banner" class="style1">
+						<div class="inner">
+							<span class="image">
+								<img src="{% static 'main/images/orlando/orlando_banner_3_2.jpg' %}" alt="" />
+							</span>
+							<header class="major">
+								<h1>Орландо</h1>
+							</header>
+							<div class="content">
+								<p>В Орландо невозможно приехать просто как турист — только как исследователь волшебных миров!<br />
+									Утром вы завтракаете с волшебниками, а вечером путешествуете по африканским саваннам. <br />
+									Это не отпуск — это самое яркое приключение, которое останется с вами навсегда!</p>
+							</div>
+						</div>
+					</section>
+
+				<!-- Main -->
+<div id="main">
+
+						<!-- One -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h2>Краткое описание</h2>
+									</header>
+									<p>Орландо — это город, где за одну поездку можно побывать в абсолютно разных мирах! Вы начнете с Волт Дисней Уорлд, где прокатитесь на космической горке «Guardians of the Galaxy» и увидите вечерний фейерверк над замком Золушки. На следующий день вас ждет сафари в Animal Kingdom, где жирафы подходят к вашему джипу, а по джунглям бродят тигры. Но настоящие сюрпризы ждут вас за пределами Диснея! В Universal Studios вы попадете в мир Гарри Поттера, пролетите на хищнике в «Парке Юрского периода» и сфотографируетесь с Человеком-пауком. А для полного погружения в природу мы отправимся на озеро Иола, где вас ждет катание на воздушной лодке через кипарисовые болота и встреча с аллигаторами в их естественной среде!</p>
+								</div>
+							</section>
+
+						<!-- Two -->
+							<section id="two" class="spotlights">
+								<section >
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/orlando/orlando_disney_4.jpg' %}" alt="" data-position="center center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>Walt Disney World</h3>
+											</header>
+											<p>Здесь вас ждет не просто парк развлечений, а целая вселенная, созданная из детских грез и волшебства. Представьте: вы стоите перед сияющим замком Золушки, чувствуете аромат свежей выпечки на Главной улице, а в воздухе витает обещание настоящего чуда. Мы не будем просто осматривать парк — мы станем его частью! Вы прокатитесь на космическом корабле в павильоне Epcot, где будущее становится реальностью. В Magic Kingdom вас ждет встреча с Микки-Маусом и головокружительное путешествие по пещерам пиратов. А вечером, когда миллионы огней зажгутся над озером, вы станете свидетелем феерического шоу фейерверков, которое заставит поверить в волшебство даже взрослых.</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button">Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+								<section >
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/orlando/orlando_animal_3.jpg' %}" alt="" data-position="top center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>Animal Kingdom</h3>
+											</header>
+											<p>Это уникальное место, где в одном парке соседствуют африканская саванна, тропические джунгли Азии и загадочные гималайские вершины. Утром вы отправитесь на сафари-экспедицию, где зебры и антилопы пробегают буквально в метре от вашего джипа, а жирафы заглядывают в окно с любопытством. Особенной станет встреча с удивительными обитателями парка: вы понаблюдаете за грациозными тиграми, играющими в водопадах, и увидите семью горилл в их естественной среде обитания. А вечером, когда зажигаются огни на Древе Жизни, вы станете свидетелем волшебного шоу, где природа и технологии сливаются в потрясающем представлении!</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button">Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+
+								<section >
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/orlando/orlando_universal_1.jpg' %}" alt="" data-position="25% 25%" />
+									</a>
+									<div class="content" id="start_anim">
+										<div class="inner">
+											<header class="major">
+												<h3>Universal Studios</h3>
+											</header>
+											<p>Почувствуйте себя героем блокбастера в мире, где оживают любимые фильмы! Вас ждут захватывающие дух американские горки, интерактивные шоу и встречи с легендарными персонажами. Ощутите адреналин, мчась на автомобиле из "Форсажа", и поборите темные силы в очках виртуальной реальности в "Гарри Поттере". Каждый уголок парка — это новая история: от загадочных улиц Лондона до футуристических пейзажей далеких планет. Вы сможете не только наблюдать за магией, но и создавать ее — с помощью волшебной палочки зажигать фонари и оживлять картины в Косом переулке. А на площадке "Мстителей" вас ждет тренировка с супергероями и фото с Железным человеком!</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button" >Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+							</section>
+</div>
+
+						<!-- Three -->
+							<section id="three">
+								<div class="inner">
+									<header class="major">
+										<h2>Озеро Иола</h2>
+									</header>
+									<p>Это не просто озеро — это целая экосистема, где в гармонии существуют кипарисовые леса, цветущие луга и извилистые водные пути. Утром, когда туман еще стелется над водой, мы отправимся на воздушной лодке сквозь лабиринты мангровых зарослей, где на ветвях восседают величественные белоголовые орланы, а в прибрежных зарослях шелестят крыльями цапли и ибисы.
+<br>
+										<br>
+Наш гид-натуралист покажет вам места, где в естественной среде обитают флоридские аллигаторы — вы увидите, как они греются на солнце, сохраняя доисторическое спокойствие. Мы проплывем через знаменитые кипарисовые рощи, где деревья растут прямо из воды, создавая сюрреалистический пейзаж, который кажется ожившей картиной.
+<br>
+										<br>
+После водной экскурсии нас ждет пикник на оборудованной площадке с видом на озеро, где вы сможете попробовать традиционные флоридские блюда. А ближе к вечеру, когда природа замирает в предвкушении заката, мы отправимся на смотровую площадку, чтобы наблюдать, как солнце окрашивает воду и небо в золотые, розовые и пурпурные тона.</p>
+								<div id="target_anim">
+								<span class="image main" id="kaseya"><img src="{% static 'main/images/orlando/orlando_aligator_2.jpg' %}" alt="" ></span>
+									<ul class="actions" style="margin-left: 7.7em;gap: 110px;">
+										<li><a href="{% url '404' %}" class="button next">Подробнее</a></li>
+										<li><a href="{% url 'home' %}#contact" class="button next" id="butToAssert" style="transform: scale(1.4);">Перейти к заявке</a></li>
+										<li><a href="{% url 'home' %}" class="button next">На главную</a></li>
+									</ul>
+								</div>
+								</div>
+
+							</section>
+
+
+				<!-- Footer -->
+			<footer id="footer" style="
+    border-top: solid 1px rgba(212, 212, 255, 0.1);
+">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="https://github.com/mrClutch473" class="icon brands alt fa-github"><span class="label">Github</span></a></li>
+								<li><a href="https://kwork.ru/user/mrclutch473" class="icon brands alt fa-bandcamp"><span class="label">Kwork</span></a></li>
+								<li><a href="https://mrclutch473@gmail.com" class="icon brands alt fa-weixin"><span class="label">Gmail</span></a></li>
+								<li><a href="https://t.me/mrClutch473" class="icon brands alt fa-telegram"><span class="label">Telegram</span></a></li>
+								<li><a href="https://vk.com/mrclutch473" class="icon brands alt fa-vk"><span class="label">Vk</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; CLUTCH CORP</li><li>Design by <a href="https://kwork.ru/user/mrclutch473">mrClutch</a></li>
+							</ul>
+						</div>
+					</footer>
+
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="{% static 'main/assets/js/jquery.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrolly.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrollex.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/browser.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/breakpoints.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/util.js' %}"></script>
+			<script src="{% static 'main/assets/js/main.js' %}"></script>
+
+
+	</body>
+</html>

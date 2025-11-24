@@ -1,0 +1,29 @@
+{% load static %}
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Успешная заявка</title>
+    <link rel="stylesheet" href="{% static 'main/css/succses_asert.css' %}" />
+    <link rel="icon" href="{% static 'main/images/florida_logo3.png' %}" type="image/png">
+</head>
+<body>
+
+
+    <nav class="menu">
+        <div class="inner">
+          <ul class="links" style="padding-left: 0px;">
+              <li><a id="thanks">Спасибо за оставленную заявку</a></li>
+          </ul>
+          <ul class="actions stacked" style="padding-left: 0px;">
+              <li><a id="back-to-main" href="{% url 'home' %}">Вернуться на главную</a></li>
+          </ul>
+      </div>
+    </nav>
+
+
+    <script src="{% static 'main/assets/js/anim_for_main.js' %}"></script>
+</body>
+</html>

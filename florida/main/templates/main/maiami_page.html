@@ -1,0 +1,204 @@
+{% load static %}
+
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Miami</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+		<link rel="stylesheet" href="{% static 'main/css/main.css' %}" />
+		<link rel="stylesheet" href="{% static 'main/css/basketball_css.css' %}" />
+		<link rel="stylesheet" href="{% static 'main/css/dop_styles_for_pages.css' %}" />
+		<link rel="icon" href="{% static 'main/images/florida_logo3.png' %}" type="image/png">
+		<noscript><link rel="stylesheet" href="{% static 'main/css/noscript.css' %}" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+				<!-- Note: The "styleN" class below should match that of the banner element. -->
+					<header id="header" class="alt style3">
+						<a href="{% url 'home' %}" class="logo"><strong>Florida</strong> <span>by Clutch</span></a>
+						<nav>
+							<a href="#menu">Меню</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="{% url 'home' %}">Главная</a></li>
+							<li><a href="{% url '404' %}">Новости</a></li>
+							<li><a href="{% url '404' %}">Тренды</a></li>
+							<li><a href="{% url '404' %}">Достопримечательности</a></li>
+						</ul>
+						<ul class="actions stacked">
+							<li><a href="{% url 'home' %}#contact" class="button next scrolly">Оставить заявку</a></li>
+						</ul>
+					</nav>
+
+				<!-- Banner -->
+				<!-- Note: The "styleN" class below should match that of the header element. -->
+					<section id="banner" class="style3">
+						<div class="inner">
+							<span class="image">
+								<img src="{% static 'main/images/miami/miami_poster4.jpg' %}" alt="" />
+							</span>
+							<header class="major">
+								<h1>Майами</h1>
+							</header>
+							<div class="content">
+								<p>Забудьте всё, что вы знали об отдыхе! Майами — это не просто город, это взрыв эмоций.<br />
+								Только здесь все ваши мечты которые раньше казались невозможными воплотятся в жизнь.</p>
+							</div>
+						</div>
+					</section>
+
+				<!-- Main -->
+<div id="main">
+
+						<!-- One -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h2>Краткое описание</h2>
+									</header>
+									<p>Загорайте на золотых пляжах Саут-Бич, которые сменяются стеклянными небоскребами Брикелла, где кипит деловая жизнь и чувствуется настоящий драйв большого города. Погрузитесь в страстную атмосферу Литл-Хаваны и пропустите стаканчик кубинского кофе, под ритмы сальсы и ароматы сигар. А затем прикоснитесь к жемчужине нашего тура - легендарной арене «Майами Хит», где рождались настоящие чемпионы. Здесь каждый сантиметр пропитан адреналином — от паркета, до самых верхних рядов. Это путешествие от мечты к реальности: от энергичной дневной суеты до ночной магии, которая останется с вами навсегда. Этот тур подарит вам настоящий Майами, без прикрас и шаблонов. Поехали?</p>
+								</div>
+							</section>
+
+						<!-- Two -->
+							<section id="two" class="spotlights">
+								<section>
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/miami/miami_south_beach__3.jpg' %}" alt="" data-position="center center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>Саут-Бич</h3>
+											</header>
+											<p>Это не просто пляж — это икона стиля и энергии, место которое вы видели на всех открытках! Мы окунемся в его неповторимую атмосферу на знаменитой набережной Оушен-драйв, где жизнь бьет ключом и конечно посетим красивейший район Ар-Деко. Вы почувствуете шелковый песок под ногами, а бирюзовая вода будет манить искупаться. Это место, где время останавливается, чтобы подарить вам момент чистой радости и беззаботности.</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button">Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+								<section>
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/miami/miami_brikell4.jpg' %}" alt="" data-position="top center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>Брикелл</h3>
+											</header>
+											<p>Забудьте о расслабленной пляжной атмосфере — сейчас вас ждет встреча с современным мегаполисом! Брикелл — это уникальный пейзаж из стеклянных небоскребов, где решаются важные сделки, а по улицам движется поток роскошных автомобилей. Мы поднимемся на смотровую площадку, и перед вами откроется удивительная картина: белоснежные яхты в заливе Бискейн кажутся маленькими игрушками на фоне бесконечной лазурной воды, а внизу кипит жизнь модных ресторанов и уютных баров. В Брикелле вас ждет идеальный микс энергии и расслабления: бурная жизнь финансового центра днем и модные вечеринки на крышах небоскребов с наступлением ночи</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button">Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+
+								<section>
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/miami/miami_havana7.png' %}" alt="" data-position="25% 25%" />
+									</a>
+									<div class="content" id="start_anim">
+										<div class="inner">
+											<header class="major">
+												<h3>Литл-Хавана</h3>
+											</header>
+											<p>Почувствуйте, как Майами сменяет небоскребы на яркие фасады и страстные ритмы! Литл-Хавана — это уголок настоящей Кубы, где время замедляется. Здесь на каждом шагу вас ждут эмоции: аромат свежесваренного кофе, дымок настоящих кубинских сигар и зажигательные звуки сальсы из окон каждого кафе. Мы окунемся в самую гущу жизни этого района! Вы сможете попробовать настоящий кубинский сэндвич, понаблюдать за игроками в домино в парке Макса Гомеса и даже заглянуть на фабрику сигар, чтобы своими глазами увидеть, как обычные листья проходят весь процесс и превращаются в те самые ароматные сигары. Это место, где не просто гуляют — здесь проживают каждый момент, наслаждаясь вкусом жизни и общения.</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button" >Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+							</section>
+</div>
+
+				<!-- Мяч -->
+    <div class="basketball-scroll">
+        <div class="basketball" id="scrollBasketball">
+            <div class="basketball-lines">
+                <div class="line line-center"></div>
+                <div class="line line-curved-1"></div>
+                <div class="line line-curved-2"></div>
+            </div>
+        </div>
+    </div>
+
+						<!-- Three -->
+							<section id="three">
+								<div class="inner">
+									<header class="major">
+										<h2>Касея-центр</h2>
+									</header>
+									<p>Это не просто баскетбольная арена — это храм, где рождались чемпионы! «Касея-центр» — дом великой команды «Майами Хит», которая дарила миру незабываемые моменты. Вы почувствуете мурашки, ступив на тот самый паркет, где тренировались Леброн Джеймс и Дуэйн Уэйд, где разворачивались легендарные финалы НБА и поднимались чемпионские флаги.
+<br>
+										<br>
+Но это только начало вашего погружения в мир баскетбола! Вас ждет уникальная возможность: присутствовать на тренировке команды, где вы увидите воочию действующих звёзд — таких как Тайлер Хиро, чья невероятная скорость и точность продолжают славные традиции клуба, или Бэма Адебайо, чья стремительная игра завораживает зрителей.
+<br>
+										<br>
+Мы получим эксклюзивный доступ: пройдем по коридорам, где ходили звезды, заглянем в раздевалку команды и даже сфотографируемся с символикой великих побед. А ещё вас ждёт посещение музея клуба — здесь вы увидите уникальные экспонаты: от знаменитой маски Дуэйна Уэйда до баскетбольного мяча с финальной игры 2013 года.
+<br>
+										<br>
+Завершим мы это незабываемое приключение на VIP-трибунах с панорамным видом на всю арену, где вы сможете представить себя на месте болельщиков во время решающих матчей плей-офф!</p>
+								<div id="target_anim">
+								<span class="image main" id="kaseya"><img src="{% static 'main/images/miami/kaseya_center6.jpg' %}" alt="" ></span>
+									<ul class="actions" style="margin-left: 7.7em;gap: 110px;">
+										<li><a href="{% url '404' %}" class="button next">Подробнее</a></li>
+										<li><a href="{% url 'home' %}#contact" class="button next" id="butToAssert" style="transform: scale(1.4);">Перейти к заявке</a></li>
+										<li><a href="{% url 'home' %}" class="button next">На главную</a></li>
+									</ul>
+								</div>
+								</div>
+
+							</section>
+
+
+				<!-- Footer -->
+			<footer id="footer" style="
+    border-top: solid 1px rgba(212, 212, 255, 0.1);
+">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="https://github.com/mrClutch473" class="icon brands alt fa-github"><span class="label">Github</span></a></li>
+								<li><a href="https://kwork.ru/user/mrclutch473" class="icon brands alt fa-bandcamp"><span class="label">Kwork</span></a></li>
+								<li><a href="https://mrclutch473@gmail.com" class="icon brands alt fa-weixin"><span class="label">Gmail</span></a></li>
+								<li><a href="https://t.me/mrClutch473" class="icon brands alt fa-telegram"><span class="label">Telegram</span></a></li>
+								<li><a href="https://vk.com/mrclutch473" class="icon brands alt fa-vk"><span class="label">Vk</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; CLUTCH CORP</li><li>Design by <a href="https://kwork.ru/user/mrclutch473">mrClutch</a></li>
+							</ul>
+						</div>
+					</footer>
+
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="{% static 'main/assets/js/jquery.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrolly.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrollex.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/browser.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/breakpoints.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/util.js' %}"></script>
+			<script src="{% static 'main/assets/js/main.js' %}"></script>
+			<script src="{% static 'main/js/basketball_anim.js' %}"></script>
+
+	</body>
+</html>

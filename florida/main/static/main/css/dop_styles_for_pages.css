@@ -1,0 +1,88 @@
+#butToAssert {
+        -webkit-text-size-adjust: none;
+    list-style: none;
+    box-sizing: inherit;
+    font-family: "Source Sans Pro", Helvetica, sans-serif;
+    appearance: none;
+    transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
+    border: 0;
+    border-radius: 0;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 0.8em;
+    font-weight: 600;
+    height: 3.5em;
+    letter-spacing: 0.25em;
+    line-height: 3.5em;
+    padding: 0 1.75em;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+    background-color: #ffffff;
+    box-shadow: none;
+    color: #242943;
+
+}
+
+#butToAssert::before {
+    content: none;
+    background-image: none;
+}
+
+#butToAssert::after {
+    content: none;
+    background-image: none;
+    -webkit-text-size-adjust: none;
+    list-style: none;
+    box-sizing: inherit;
+    font-family: "Source Sans Pro", Helvetica, sans-serif;
+    appearance: none;
+    transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
+    border: 0;
+    border-radius: 0;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 0.8em;
+    font-weight: 600;
+    height: 3.5em;
+    letter-spacing: 0.25em;
+    line-height: 3.5em;
+    padding: 0 1.75em;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+    background-color: #ffffff;
+    box-shadow: none;
+    color: #242943;
+}
+
+
+#butToAssert:hover {
+    content: none;
+    background-image: none;
+    -webkit-text-size-adjust: none;
+    list-style: none;
+    box-sizing: inherit;
+    font-family: "Source Sans Pro", Helvetica, sans-serif;
+    appearance: none;
+    transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
+    border: 0;
+    border-radius: 0;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 0.8em;
+    font-weight: 600;
+    height: 3.5em;
+    letter-spacing: 0.25em;
+    line-height: 3.5em;
+    padding: 0 1.75em;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+    background-color: #9bf1ff !important;
+    box-shadow: none;
+    color: #242943 !important;
+}

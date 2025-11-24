@@ -1,0 +1,228 @@
+{% load static %}
+
+
+<!DOCTYPE HTML>
+
+<html>
+	<head>
+		<title>Florida</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+		<link rel="stylesheet" href="{% static 'main/css/main.css' %}" />
+		<link rel="icon" href="{% static 'main/images/florida_logo3.png' %}" type="image/png">
+		<noscript><link rel="stylesheet" href="{% static 'main/css/noscript.css' %}" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header" class="alt">
+						<a href="index.html" class="logo"><strong>Florida</strong> <span>by Clutch</span></a>
+						<nav>
+							<a href="#menu">Меню</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="{% url 'home' %}">Главная</a></li>
+							<li><a href="landing.html">Новости</a></li>
+							<li><a href="generic.html">Тренды</a></li>
+							<li><a href="elements.html">Достопримечательности</a></li>
+						</ul>
+						<ul class="actions stacked">
+							<li><a href="#contact" class="button next scrolly">Оставить заявку</a></li>
+						</ul>
+					</nav>
+
+				<!-- Banner -->
+					<section id="banner" class="major">
+						<div class="inner">
+							<header class="major">
+								<h1>Тур по Флориде</h1>
+							</header>
+							<div class="content">
+								<p>Приглашаю тебя отправиться в удивительное путешествие<br />
+								по самому теплому и красивому штату сша</p>
+								<ul class="actions">
+									<li><a href="#one" class="button next scrolly">Вперёд</a></li>
+								</ul>
+							</div>
+						</div>
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- One -->
+							<section id="one" class="tiles">
+								<article>
+									<span class="image">
+										<img src="{% static 'main/images/pic01_m.jpg' %}" alt="" />
+									</span>
+									<header class="major">
+										<h3><a href="{% url 'orlando' %}" class="link">Орландо</a></h3>
+										<p>Центр развлечения и туризма</p>
+									</header>
+								</article>
+								<article>
+									<span class="image">
+										<img src="{% static 'main/images/pic02_m.jpg' %}" alt="" />
+									</span>
+									<header class="major">
+										<h3><a href="{% url 'miami' %}" class="link">Майами</a></h3>
+										<p>Мегаполис с бурной ночной жизнью</p>
+									</header>
+								</article>
+								<article>
+									<span class="image">
+										<img src="{% static 'main/images/pic03_m.jpg' %}" alt="" />
+									</span>
+									<header class="major">
+										<h3><a href="{% url 'key-west' %}" class="link">Ки-Уэст</a></h3>
+										<p>Райский остров с уникальной культурой</p>
+									</header>
+								</article>
+								<article>
+									<span class="image">
+										<img src="{% static 'main/images/pic04_m_2.jpg' %}" alt="" />
+									</span>
+									<header class="major">
+										<h3><a href="{% url 'fort' %}" class="link">Форт-Лодердейл</a></h3>
+										<p>Столица мирового яхтинга</p>
+									</header>
+								</article>
+								<article>
+									<span class="image">
+										<img src="{% static 'main/images/pic05_m.jpg' %}" alt="" />
+									</span>
+									<header class="major">
+										<h3><a href="{% url 'tampa' %}" class="link">Тампа</a></h3>
+										<p>Яркий город с живописными пляжами</p>
+									</header>
+								</article>
+								<article>
+									<span class="image">
+										<img src="{% static 'main/images/pic06_m.jpg' %}" alt="" />
+									</span>
+									<header class="major">
+										<h3><a href="{% url '404' %}" class="link">Эверглейдс</a></h3>
+										<p>Уникальный природный заповедник</p>
+									</header>
+								</article>
+							</section>
+
+						<!-- Two -->
+							<section id="two">
+								<div class="inner">
+									<header class="major">
+										<h2>Отправляйся в путешествие</h2>
+									</header>
+									<p>Представьте место, где закаты не просто вечернее явление, а настоящее шоу, растянувшееся на белоснежных пляжах. Где в одном дне умещается волшебство Диснейленда, первозданная мощь Эверглейдс и безумная энергия Оруэлл-стрит. Это не отпуск. Это побег в мир, где каждый день — это новая глава приключения. Флорида ждет.</p>
+									<ul class="actions">
+										<li><a href="#contact" class="button next scrolly">Перейти к заявке</a></li>
+									</ul>
+								</div>
+							</section>
+
+					</div>
+
+				<!-- Contact -->
+					<section id="contact">
+						<div class="inner">
+							<section>
+								<form method="post" action="#">
+									{% csrf_token %}
+
+									<div class="fields">
+										<div class="field half">
+											<label>Имя</label>
+											{{ form.name }}
+										</div>
+										<div class="field half">
+											<label>Почта</label>
+											{{ form.mail }}
+
+										</div>
+										<div class="field">
+											<label>Город</label>
+											{{ form.city }}
+										</div>
+										<div class="field">
+											<label>Сообщение</label>
+											{{ form.massage }}
+										</div>
+									</div>
+									<ul class="actions">
+										<li><input type="submit" value="Оставить заявку" class="primary" /></li>
+										<li><input type="reset" value="Очистить" /></li>
+									</ul>
+									<span>{{ error }}</span>
+								</form>
+							</section>
+							<section class="split">
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-envelope"></span>
+										<h3>Наша почта</h3>
+										<a href="https://mrclutch473@gmail.com">mrclutch473@gmail.com</a>
+									</div>
+								</section>
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-phone"></span>
+										<h3>Телефон</h3>
+										<span>+7 (978) 203-58-42</span>
+									</div>
+								</section>
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-home"></span>
+										<h3>Адрес</h3>
+										<span>
+										Волгоградская область, Волгоград<br />
+										Тимирязева 35.</span>
+										<br />
+										Республика Крым, Симферополь<br />
+										Куйбышева 13.</span>
+									</div>
+								</section>
+							</section>
+						</div>
+					</section>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="https://github.com/mrClutch473" class="icon brands alt fa-github"><span class="label">Github</span></a></li>
+								<li><a href="https://kwork.ru/user/mrclutch473" class="icon brands alt fa-bandcamp"><span class="label">Kwork</span></a></li>
+								<li><a href="https://mrclutch473@gmail.com" class="icon brands alt fa-weixin"><span class="label">Gmail</span></a></li>
+								<li><a href="https://t.me/mrClutch473" class="icon brands alt fa-telegram"><span class="label">Telegram</span></a></li>
+								<li><a href="https://vk.com/mrclutch473" class="icon brands alt fa-vk"><span class="label">Vk</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; CLUTCH CORP</li><li>Design by <a href="https://kwork.ru/user/mrclutch473">mrClutch</a></li>
+							</ul>
+						</div>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="{% static 'main/assets/js/jquery.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrolly.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrollex.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/browser.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/breakpoints.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/util.js' %}"></script>
+			<script src="{% static 'main/assets/js/main.js' %}"></script>
+
+
+
+	</body>
+</html>

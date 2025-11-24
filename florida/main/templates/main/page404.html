@@ -1,0 +1,91 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Development</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+		<link rel="stylesheet" href="{% static 'main/css/main.css' %}" />
+		<link rel="icon" href="{% static 'main/images/florida_logo3.png' %}" type="image/png">
+		<noscript><link rel="stylesheet" href="{% static 'main/css/noscript.css' %}" /></noscript>
+</head>
+<body>
+<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header" class="alt">
+						<a href="{% url 'home' %}" class="logo"><strong>Florida</strong> <span>by Clutch</span></a>
+						<nav>
+							<a href="#menu">Меню</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="{% url 'home' %}">Главная</a></li>
+							<li><a href="landing.html">Новости</a></li>
+							<li><a href="generic.html">Тренды</a></li>
+							<li><a href="elements.html">Достопримечательности</a></li>
+						</ul>
+						<ul class="actions stacked">
+							<li><a href="#contact" class="button next scrolly">Оставить заявку</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Three -->
+							<section id="three">
+								<div class="inner">
+									<header class="major">
+										<h2>Страница в разработке</h2>
+									</header>
+									<p>К сожалению данная страница на данный момент находится в разработке!
+									<br><br>Я очень стараюсь и активно веду разработку поэтому данная страница будет доступна в ближайшее время.
+									<br><br>Пока можете ознакомиться с другими страницами на сайте. Желаю удачи ^_^</p>
+								<div id="target_anim">
+								<span class="image main" id="kaseya"><img src="{% static 'main/images/404_image.png' %}" alt="" ></span>
+									<ul class="actions" style="justify-content: center;">
+										<li><a href="{% url 'home' %}" style="transform: scale(1.8);" class="button next">На главную</a></li>
+									</ul>
+								</div>
+								</div>
+
+							</section>
+
+                    </div>
+
+                <!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="https://github.com/mrClutch473" class="icon brands alt fa-github"><span class="label">Github</span></a></li>
+								<li><a href="https://kwork.ru/user/mrclutch473" class="icon brands alt fa-bandcamp"><span class="label">Kwork</span></a></li>
+								<li><a href="https://mrclutch473@gmail.com" class="icon brands alt fa-weixin"><span class="label">Gmail</span></a></li>
+								<li><a href="https://t.me/mrClutch473" class="icon brands alt fa-telegram"><span class="label">Telegram</span></a></li>
+								<li><a href="https://vk.com/mrclutch473" class="icon brands alt fa-vk"><span class="label">Vk</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; CLUTCH CORP</li><li>Design by <a href="https://kwork.ru/user/mrclutch473">mrClutch</a></li>
+							</ul>
+						</div>
+					</footer>
+
+			</div>
+
+				<!-- Scripts -->
+			<script src="{% static 'main/assets/js/jquery.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrolly.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrollex.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/browser.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/breakpoints.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/util.js' %}"></script>
+			<script src="{% static 'main/assets/js/main.js' %}"></script>
+
+</body>
+</html>

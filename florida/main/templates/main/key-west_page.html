@@ -1,0 +1,191 @@
+{% load static %}
+
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Key-West</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+		<link rel="stylesheet" href="{% static 'main/css/main.css' %}" />
+		<link rel="stylesheet" href="{% static 'main/css/dop_styles_for_pages.css' %}" />
+		<link rel="stylesheet" href="{% static 'main/css/dop_styles_orlando.css' %}" />
+		<link rel="icon" href="{% static 'main/images/florida_logo3.png' %}" type="image/png">
+		<noscript><link rel="stylesheet" href="{% static 'main/css/noscript.css' %}" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+				<!-- Note: The "styleN" class below should match that of the banner element. -->
+					<header id="header" class="alt style2">
+						<a href="{% url 'home' %}" class="logo"><strong>Florida</strong> <span>by Clutch</span></a>
+						<nav>
+							<a href="#menu">Меню</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="{% url 'home' %}">Главная</a></li>
+							<li><a href="{% url '404' %}">Новости</a></li>
+							<li><a href="{% url '404' %}">Тренды</a></li>
+							<li><a href="{% url '404' %}">Достопримечательности</a></li>
+						</ul>
+						<ul class="actions stacked">
+							<li><a href="{% url 'home' %}#contact" class="button next scrolly">Оставить заявку</a></li>
+						</ul>
+					</nav>
+
+				<!-- Banner -->
+				<!-- Note: The "styleN" class below should match that of the header element. -->
+					<section id="banner" class="style2">
+						<div class="inner">
+							<span class="image">
+								<img src="{% static 'main/images/key-west/key_west_banner.jpg' %}" alt="" />
+							</span>
+							<header class="major">
+								<h1>Ки-Уэст</h1>
+							</header>
+							<div class="content">
+								<p>Здесь нет пафосных курортов — только домики в карибском стиле, гавани с яхтами и закаты, которые весь город провожает аплодисментами. Плавайте с дельфинами, ныряйте к коралловым рифам и пробуете тот самый лаймовый пирог, ради которого сюда едут гурманы со всего мира. Это место, где можно надеть гавайскую рубашку в полдень и не снимать её до утра!</p>
+							</div>
+						</div>
+					</section>
+
+				<!-- Main -->
+<div id="main">
+
+						<!-- One -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h2>Краткое описание</h2>
+									</header>
+									<p>Представьте место, где США плавно перетекают в Карибский рай! Вы начнете свое путешествие с Мэллори-сквер - знаменитой набережной, где весь город собирается провожать солнце аплодисментами под выступления уличных артистов. На следующее утро вас ждет сноркелинг в Национальном морском заповеднике, где сквозь кристально чистую воду вы увидите разноцветные коралловые сады и стаи тропических рыб. Но самые яркие впечатления ждут вас на экскурсии по дому-музею Хемингуэя, где среди тенистых садов вас встретят потомки шестипалых котов легендарного писателя. А для настоящего погружения в местный колорит мы отправимся на пляж Сматерс, где белый песок и бирюзовая вода создают идеальные условия для отдыха, а в ближайших кафе подают тот самый освежающий лаймовый пирог, ставший символом острова!</p>
+								</div>
+							</section>
+
+						<!-- Two -->
+							<section id="two" class="spotlights">
+								<section >
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/key-west/key_west_square5.jpg' %}" alt="" data-position="center center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>Мэллори-сквер</h3>
+											</header>
+											<p>Это не просто набережная, а настоящее культурное сердце Ки-Уэста, где сливаются воедино история, искусство и магия тропического вечера. Представьте: вы стоите среди разноцветных викторианских особняков, чувствуете свежий бриз с океана и слышите живую музыку уличных артистов — от джазовых импровизаций до зажигательных карибских ритмов.
+
+Мы не будем просто наблюдать за закатом — станем частью древней традиции! Вы увидите, как факиры жонглируют огненными шарами, акробаты взлетают под розовеющее небо, а местные ремесленники демонстрируют свои работы. А когда солнце коснется горизонта, вся набережная взорвется аплодисментами — этот момент единения с сотнями людей, провожающих день, останется в памяти навсегда.</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button">Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+								<section >
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/key-west/key_west_fishes2.jpg' %}" alt="" data-position="top center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>Национальный морской заповедник</h3>
+											</header>
+											<p>Здесь вас ждет настоящее буйство красок: кристально чистая вода переливается всеми оттенками синего, а коралловые рифы сверкают яркими пятнами — розовыми, желтыми и фиолетовыми. Представьте: вы плывете над подводными садами, где среди коралловых ветвей мелькают стайки разноцветных рыбок — словно живые самоцветы.
+
+Мы увидим, как солнечные лучи играют в воде, создавая на дне играющие золотые узоры. Вы поплаваете рядом с элегантными морскими черепахами и заметите забавных рыбок-клоунов, прячущихся в водорослях. А в завершение нас ждет незабываемое зрелище — закат, который окрашивает все вокруг в теплые оранжевые и розовые тона.</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button">Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+
+								<section >
+									<a href="{% url '404' %}" class="image">
+										<img src="{% static 'main/images/key-west/key_west_cat2.jpg' %}" alt="" data-position="25% 25%" />
+									</a>
+									<div class="content" id="start_anim">
+										<div class="inner">
+											<header class="major">
+												<h3>Дом-музей Хемингуэя</h3>
+											</header>
+											<p>Перенеситесь в 1930-е годы, в самый творческий период жизни легендарного писателя! Этот уютный особняк в стиле испанской колониальной архитектуры утопает в зелени тропического сада. Здесь вы увидите подлинную обстановку — от знаменитой печатной машинки Royal, на которой создавались "По ком звонит колокол", до личной библиотеки с редкими изданиями.
+
+Особую атмосферу создают уникальные обитатели дома — потомки шестипалых котов Хемингуэя. Эти пушистые хранители музея нежатся на солнце в том же саду, где их предки вдохновляли писателя на создание персонажей.</p>
+											<ul class="actions">
+												<li><a href="{% url '404' %}" class="button" >Подробнее</a></li>
+											</ul>
+										</div>
+									</div>
+								</section>
+							</section>
+</div>
+
+						<!-- Three -->
+							<section id="three">
+								<div class="inner">
+									<header class="major">
+										<h2>Пляж Сматерс</h2>
+									</header>
+									<p>Представьте место, где сливаются в гармонии все краски Карибов: ослепительно белый песок, нежно обнимающий бирюзовую лагуну, изумрудные кокосовые пальмы, склонившиеся над бирюзовой гладью, и бескрайнее лазурное небо, отражающееся в прозрачных водах. Это не просто пляж — это живая картина, созданная самой природой!
+
+<br><br>Мы проведем здесь незабываемый день, наполненный самыми яркими впечатлениями. Утром вы сможете поплавать в теплых объятиях океана, где сквозь кристальную воду видны стайки разноцветных рыбок. Днем — позагорать на шелковистом песке под мелодичный шепот волн и ритмы карибской музыки из пляжного бара. А ближе к вечеру нас ждет пикник с местными деликатесами: сочными креветками, только что выловленными омарами и, конечно, тем самым нежным лаймовым пирогом, который станет сладкой точкой в вашем путешествии!</p>
+								<div id="target_anim">
+								<span class="image main" id="kaseya"><img src="{% static 'main/images/key-west/key_west_beach2.jpg' %}" alt="" ></span>
+									<ul class="actions" style="margin-left: 7.7em;gap: 110px;">
+										<li><a href="{% url '404' %}" class="button next">Подробнее</a></li>
+										<li><a href="{% url 'home' %}#contact" class="button next" id="butToAssert" style="transform: scale(1.4);">Перейти к заявке</a></li>
+										<li><a href="{% url 'home' %}" class="button next">На главную</a></li>
+									</ul>
+								</div>
+								</div>
+
+							</section>
+
+
+				<!-- Footer -->
+			<footer id="footer" style="
+    border-top: solid 1px rgba(212, 212, 255, 0.1);
+">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="https://github.com/mrClutch473" class="icon brands alt fa-github"><span class="label">Github</span></a></li>
+								<li><a href="https://kwork.ru/user/mrclutch473" class="icon brands alt fa-bandcamp"><span class="label">Kwork</span></a></li>
+								<li><a href="https://mrclutch473@gmail.com" class="icon brands alt fa-weixin"><span class="label">Gmail</span></a></li>
+								<li><a href="https://t.me/mrClutch473" class="icon brands alt fa-telegram"><span class="label">Telegram</span></a></li>
+								<li><a href="https://vk.com/mrclutch473" class="icon brands alt fa-vk"><span class="label">Vk</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; CLUTCH CORP</li><li>Design by <a href="https://kwork.ru/user/mrclutch473">mrClutch</a></li>
+							</ul>
+						</div>
+					</footer>
+
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="{% static 'main/assets/js/jquery.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrolly.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/jquery.scrollex.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/browser.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/breakpoints.min.js' %}"></script>
+			<script src="{% static 'main/assets/js/util.js' %}"></script>
+			<script src="{% static 'main/assets/js/main.js' %}"></script>
+
+
+	</body>
+</html>
