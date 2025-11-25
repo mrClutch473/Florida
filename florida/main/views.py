@@ -4,6 +4,8 @@ from django.shortcuts import render, redirect
 from django.http import HttpResponse
 from .forms import AplicationsForm
 
+#Основные функции для обработки страниц:
+
 def main_page(request):
     err = ''
     if request.method == 'POST':
